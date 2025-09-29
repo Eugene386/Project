@@ -1,0 +1,4 @@
+﻿  Project.cpp
+C:\Users\user\source\repos\Project\Project\Project.cpp(312,29): warning C4805: ==: небезопасное смешение типа "int" и типа "bool" в операции
+C:\Users\user\source\repos\Project\Project\Project.cpp(255,39): warning C4101: size: неиспользованная локальная переменная
+  Project.vcxproj -> C:\Users\user\source\repos\Project\x64\Debug\Project.exe
